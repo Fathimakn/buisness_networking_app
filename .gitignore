@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+*.py[cod]
+*.swp
+*.swo
+
+# Env files
+.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.build/
+.dist/
+*.egg-info/
+.eggs/
+
+# Django migrations
+*/migrations/*.py
+*/migrations/*.pyc
+!*/migrations/__init__.py
+
+# Pytest
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Media / Static
+media/
+staticfiles/
+
+# MacOS
+.DS_Store
+
+# Node / frontend (if using React/Vue)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Logs
+*.log
